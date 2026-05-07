@@ -1,0 +1,13 @@
+# Foundry build artifacts
+/out/
+/cache/
+
+# Environment — contains student credentials, never commit to public repos
+.env
+
+# Foundry binary (downloaded locally)
+foundry-bin/
+
+# OS
+.DS_Store
+Thumbs.db
